@@ -2,8 +2,8 @@
 #SBATCH --cluster=genius
 #SBATCH -A lp_edu_evol_quant_genetics
 #SBATCH --job-name=vcf_filter_qc
-#SBATCH --output=logs/vcf_filter_Wouter_%j.out
-#SBATCH --error=logs/vcf_filter_Wouter_%j.err
+#SBATCH --output=logs/filtering_gwas_final_%j.out
+#SBATCH --error=logs/filtering_gwas_final_%j.err
 #SBATCH --time=04:00:00
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=32G
@@ -30,7 +30,7 @@ module load PLINK/2.0.0-a.6.9-gfbf-2024a
 # INPUT / OUTPUT
 # -----------------------------------------------------------------------------
 INPUT_VCF="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot/gwas_experiment.vcf.gz"
-OUT_PREFIX="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot/changed_wouter"
+OUT_PREFIX="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot"
 
 # -----------------------------------------------------------------------------
 # FILTER THRESHOLDS — edit these to suit your cohort
