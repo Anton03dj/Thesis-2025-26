@@ -42,7 +42,7 @@ conda activate bio_env || die "Conda activation failed"
 ########################################
 # INPUTS
 ########################################
-VCF_ORIG="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot/changed_wouter/GWAS_experiment.final.vcf.gz"
+VCF_ORIG="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot/GWAS_experiment.final.vcf.gz"
 VCF_RENAMED="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot/tmp/GWAS_experiment.final.renamed.vcf.gz"
 VCF="$VCF_RENAMED"
 PHENO="/scratch/leuven/362/vsc36216/Daphnia/GWAS/VCF_pilot/phenotypes/phenotype_file.txt"
